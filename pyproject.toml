@@ -1,0 +1,13 @@
+[project]
+name = "ai_agent1"
+version = "0.1.0"
+description = "AI Agent"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "openai>=1.66.3",
+    "python-dotenv>=1.0.1",
+    "requests>=2.32.3",
+]
+
+
